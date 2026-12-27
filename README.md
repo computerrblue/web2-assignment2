@@ -58,6 +58,3 @@ Things I wrote by hand in Assignment 1 that Express now does:
 5. **JSON responses:** `sendJson()` with `res.writeHead()`, `JSON.stringify()` and `res.end()` is replaced by `res.status().json()`.
 6. **Async errors:** the `try/catch` around `route()` in `server.js` is replaced by Express 5, which passes rejected promises to the error handler.
 
-## AI usage statement
-
-Claude (Anthropic) was used to write the initial version of the project: the application code, the Postman collection and this README. The validation rules and the sample data come from my Assignment 1, which was also created with Claude's help.
